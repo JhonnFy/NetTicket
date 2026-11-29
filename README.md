@@ -287,11 +287,16 @@ Leer archivos JSON locales, deserializarlos a DTOs de Input e insertar los regis
 6. ✅ Crear RutaJsonRepository con el método ConsultarRutasJson(string entidad).
 7. ⬜ Registrar RutaJsonRepository en DependencyInjection.
 8. ✅ Modificar los 5 deserializadores para que obtengan la ruta desde RutaJsonRepository.
-9. ⬜ Recorrer la lista de cada entidad deserializada.
-10. ⬜ Insertar cada registro en la DB usando el servicio/repositorio existente.
-11. ⬜ Manejar errores por inserción (try/catch, decidir si parar o continuar).
-12. ⬜ Confirmar cuántos registros se insertaron o mostrar error.
-13. ⬜ Configurar `<CopyToOutputDirectory>` en el `.csproj` para que los JSON se copien al directorio de salida.
+9. ⬜ Crear la capa `Services/JsRules`.
+10. ⬜ Crear las clases de servicio JSON, una por entidad (CategoriaJsonService, EstadoJsonService, UsuarioJsonService, TicketJsonService, ComentarioJsonService).
+11. ⬜ Implementar en cada servicio el método que recibe la lista deserializada y llama a su repositorio de inserción.
+12. ⬜ Crear la capa `JsonRepositoriesCRUD` con un repositorio por entidad para insertar en MySQL.
+13. ⬜ Registrar los servicios y repositorios JSON en DependencyInjection.
+14. ⬜ Recorrer la lista de cada entidad deserializada.
+15. ⬜ Insertar cada registro en la DB usando los servicios JSON nuevos.
+16. ⬜ Manejar errores por inserción (try/catch, decidir si parar o continuar).
+17. ⬜ Confirmar cuántos registros se insertaron o mostrar error.
+18. ⬜ Configurar `<CopyToOutputDirectory>` en el `.csproj` para que los JSON se copien al directorio de salida.
 
 
 ## ETL
