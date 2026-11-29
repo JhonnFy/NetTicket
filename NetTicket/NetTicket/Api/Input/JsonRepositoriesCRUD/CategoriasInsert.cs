@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NetTicket.Api.Input.InsertJson
+namespace NetTicket.Api.Input.JsonRepositoriesCRUD
 {
-    public class UsuariosInsert
+    public class CategoriasInsert
     {
 
 
