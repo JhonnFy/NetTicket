@@ -16,13 +16,6 @@ namespace NetTicket.Api.Input.Deserializar
         {
             try
             {
-                string ruta = "NetTicket/Api/Input/EstadosApi/EstadosApi.json";
-
-                using FileStream stream = File.OpenRead(ruta);
-
-                var inputEstados = await JsonSerializer.DeserializeAsync<List<EstadosInput>>(stream);
-
-                return inputEstados ?? new List<EstadosInput>();
 
             }catch(Exception ex)
             {
