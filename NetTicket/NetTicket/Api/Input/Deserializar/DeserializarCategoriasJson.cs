@@ -1,12 +1,12 @@
-﻿using NetTicket.Api.Output.OutputDTOs;
-using System;
+﻿using System;
+using NetTicket.Api.Output.OutputDTOs;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Text.Json;
 using NetTicket.Api.Input.InputDTOs;
-using NetTicket.Api.Input.JsonRepositoriesCRUD;
+using NetTicket.Api.Data.JsonRepositoriesCRUD;
 
 
 namespace NetTicket.Api.Input.Deserializar

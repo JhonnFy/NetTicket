@@ -24,7 +24,11 @@
 
 
   <ItemGroup>
+    <Folder Include="Api\OrquestadorJson\OrquestadorOutput\" />
+    <Folder Include="Api\OrquestadorJson\OrquestadorInput\" />
     <Folder Include="Api\Output\Serializar\" />
+    <Folder Include="Api\Services\BusinessRulesJson\" />
+    <Folder Include="Api\Services\OutputServicesJson\" />
   </ItemGroup>	
 
 

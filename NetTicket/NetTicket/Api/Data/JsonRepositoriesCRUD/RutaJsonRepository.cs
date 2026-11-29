@@ -3,14 +3,16 @@ using NetTicket.Data.Connection;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NetTicket.Api.Input.JsonRepositoriesCRUD
+namespace NetTicket.Api.Data.JsonRepositoriesCRUD
 {
     public class RutaJsonRepository
     {
         private readonly Conexion _conexion;
+
         public RutaJsonRepository(Conexion conexion)
         {
             _conexion = conexion;
@@ -29,7 +31,7 @@ namespace NetTicket.Api.Input.JsonRepositoriesCRUD
 
                 await using MySqlDataReader reader = await cmd.ExecuteReaderAsync();
 
-                if(await reader.ReadAsync())
+                if (await reader.ReadAsync())
                 {
                     return reader.GetString("ruta");
                 }
