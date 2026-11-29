@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace NetTicket.Api.Input.JsonRepositoriesCRUD
 {
-    public class UsuariosInsert
+    public class CategoriaRepositoryJson
     {
 
 
