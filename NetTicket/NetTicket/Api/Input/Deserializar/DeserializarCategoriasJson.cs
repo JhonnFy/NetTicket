@@ -12,12 +12,19 @@ namespace NetTicket.Api.Input.Deserializar
 {
     public class DeserializarCategoriasJson
     {
+
+        public DeserializarCategoriasJson()
+        {
+
+        }
+
+
         public static async Task<List<CategoriaInput>> DeserializarCategorias()
         {
             try
             {
 
-                string ruta = "NetTicket/Api/Input/CategoriasApi/CategoriasApi.json";
+                
 
                 using FileStream stream = File.OpenRead(ruta);
 
