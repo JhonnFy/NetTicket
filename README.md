@@ -286,7 +286,7 @@ Leer archivos JSON locales, deserializarlos a DTOs de Input e insertar los regis
 5. ✅ Crear el SP ConsultarRutasJson que devuelve la ruta de una entidad.
 6. ✅ Crear RutaJsonRepository con el método ConsultarRutasJson(string entidad).
 7. ⬜ Registrar RutaJsonRepository en DependencyInjection.
-8. ⬜ Modificar los 5 deserializadores para que obtengan la ruta desde RutaJsonRepository.
+8. ✅ Modificar los 5 deserializadores para que obtengan la ruta desde RutaJsonRepository.
 9. ⬜ Recorrer la lista de cada entidad deserializada.
 10. ⬜ Insertar cada registro en la DB usando el servicio/repositorio existente.
 11. ⬜ Manejar errores por inserción (try/catch, decidir si parar o continuar).
