@@ -40,7 +40,7 @@ namespace NetTicket.Api.Data.JsonRepositoriesCRUD
 
             }catch(Exception ex)
             {
-                Console.WriteLine("RutaJsonRepository ConsultarRutasJson" + ex.Message);
+                Console.WriteLine("RutaJsonRepository ConsultarRutasJson " + ex.Message);
                 throw;
             }
         }
