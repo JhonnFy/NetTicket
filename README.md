@@ -287,7 +287,7 @@ Leer archivos JSON locales, deserializarlos a DTOs de Input e insertar los regis
 6. ✅ Crear RutaJsonRepository con el método ConsultarRutasJson(string entidad).
 7. ⬜ Registrar RutaJsonRepository en DependencyInjection.
 8. ✅ Modificar los 5 deserializadores para que obtengan la ruta desde RutaJsonRepository.
-9. ⬜ Crear la capa `Services/JsRules`.
+9. ✅ Crear la capa `Services/JsRules`.
 10. ⬜ Crear las clases de servicio JSON, una por entidad (CategoriaJsonService, EstadoJsonService, UsuarioJsonService, TicketJsonService, ComentarioJsonService).
 11. ⬜ Implementar en cada servicio el método que recibe la lista deserializada y llama a su repositorio de inserción.
 12. ⬜ Crear la capa `JsonRepositoriesCRUD` con un repositorio por entidad para insertar en MySQL.
