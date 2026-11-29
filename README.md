@@ -282,11 +282,16 @@ Leer archivos JSON locales, deserializarlos a DTOs de Input e insertar los regis
 1. ✅ Crear los DTOs de Input (CategoriaInput, EstadosInput, UsuariosInput, TicketsInput, ComentariosInput).
 2. ✅ Crear el método que lee y deserializa el JSON de categorías (DeserializarCategorias).
 3. ✅ Crear los deserializadores para las otras 4 entidades (Estados, Usuarios, Tickets, Comentarios).
-4. ⬜ Recorrer la lista de cada entidad deserializada.
-5. ⬜ Insertar cada registro en la DB usando el servicio/repositorio existente.
-6. ⬜ Manejar errores por inserción (try/catch, decidir si parar o continuar).
-7. ⬜ Confirmar cuántos registros se insertaron o mostrar error.
-8. ⬜ Configurar `<CopyToOutputDirectory>` en el `.csproj` para que los JSON se copien al directorio de salida.
+4. ✅ Crear la tabla RutasJson en la DB con las rutas de los 5 JSON.
+5. ✅ Crear el SP ConsultarRutasJson que devuelve la ruta de una entidad.
+6. ✅ Crear RutaJsonRepository con el método ConsultarRutasJson(string entidad).
+7. ⬜ Registrar RutaJsonRepository en DependencyInjection.
+8. ⬜ Modificar los 5 deserializadores para que obtengan la ruta desde RutaJsonRepository.
+9. ⬜ Recorrer la lista de cada entidad deserializada.
+10. ⬜ Insertar cada registro en la DB usando el servicio/repositorio existente.
+11. ⬜ Manejar errores por inserción (try/catch, decidir si parar o continuar).
+12. ⬜ Confirmar cuántos registros se insertaron o mostrar error.
+13. ⬜ Configurar `<CopyToOutputDirectory>` en el `.csproj` para que los JSON se copien al directorio de salida.
 
 
 ## ETL
