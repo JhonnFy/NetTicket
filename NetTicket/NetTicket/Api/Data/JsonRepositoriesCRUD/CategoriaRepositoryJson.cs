@@ -1,6 +1,6 @@
 ﻿using MySqlConnector;
-using NetTicket.Api.Input.InputDTOs;
 using NetTicket.Data.Connection;
+using NetTicket.Api.Input.InputDTOs;
 using NetTicket.Models;
 using System;
 using System.Collections.Generic;
@@ -20,7 +20,7 @@ namespace NetTicket.Api.Data.JsonRepositoriesCRUD
             _conexion = conexion;
         }
 
-        public async Task<int>CreateJson(string nombre)
+        public async Task<int> CreateCategoriaRepositoryJson(string nombre)
         {
             try
             {
@@ -37,7 +37,7 @@ namespace NetTicket.Api.Data.JsonRepositoriesCRUD
             }
             catch(Exception ex)
             {
-                Console.WriteLine("CategoriaRepositoryJson CreateJson " + ex.Message);
+                Console.WriteLine("CategoriaRepositoryJson CreateCategoriaRepositoryJson " + ex.Message);
                 throw;
             }
         }
