@@ -41,7 +41,5 @@ namespace NetTicket.Api.Data.JsonRepositoriesCRUD
                 throw;
             }
         }
-
-
     }
 }
